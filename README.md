@@ -1,6 +1,5 @@
 <p align="center"><a href="https://nejm.studio"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madaniksa/nejm-studio/main/images/sites-sombre-tel.webp">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/madaniksa/nejm-studio/main/images/sites-clair-tel.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/madaniksa/nejm-studio/main/images/sites-sombre-tel.webp">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madaniksa/nejm-studio/main/images/sites-sombre.webp">
     <img src="https://raw.githubusercontent.com/madaniksa/nejm-studio/main/images/sites-clair.webp" width="100%" alt="Nejm Studio. Des sites dignes d'une grande marque.">
   </picture></a></p>
